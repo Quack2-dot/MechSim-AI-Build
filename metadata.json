@@ -1,0 +1,6 @@
+{
+  "name": "MechSim AI",
+  "description": "Engineering study platform for first-year kinematics and dynamics with Gemini tutoring and real-time physics simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
